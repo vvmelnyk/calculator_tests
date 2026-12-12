@@ -1,0 +1,17 @@
+calculator\tests\MultDoubleTest.class
+calculator\tests\DivDoubleTest.class
+calculator\tests\MultLongTest.class
+calculator\tests\SumLongTest.class
+calculator\tests\IsPositiveTest.class
+calculator\tests\TgDoubleTest.class
+calculator\tests\SubLongTest.class
+calculator\tests\SqrtDoubleTest.class
+calculator\tests\BaseTest.class
+calculator\tests\SubDoubleTest.class
+calculator\tests\SinDoubleTest.class
+calculator\tests\SumDoubleTest.class
+calculator\tests\CosDoubleTest.class
+calculator\tests\PowDoubleTest.class
+calculator\tests\IsNegativeTest.class
+calculator\tests\CtgDoubleTest.class
+calculator\tests\DivLongTest.class

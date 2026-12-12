@@ -1,0 +1,23 @@
+-------------------------------------------------------------------------------
+Test set: calculator.tests.SqrtDoubleTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.301 s <<< FAILURE! -- in calculator.tests.SqrtDoubleTest
+calculator.tests.SqrtDoubleTest.returnsNaNForNegativeInput -- Time elapsed: 0.014 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Incorrect square root result for -9.0 ==> expected: <NaN> but was: <3.0>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:70)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:929)
+	at calculator.tests.SqrtDoubleTest.returnsNaNForNegativeInput(SqrtDoubleTest.java:26)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:507)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1490)
+	at java.base/java.util.concurrent.ForkJoinPool.helpJoin(ForkJoinPool.java:2248)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:495)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:665)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:507)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
